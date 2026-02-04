@@ -370,7 +370,7 @@ if (
 {
 	$arMenuB24[] = [
 		Loc::getMessage('TOP_MENU_IM_MESSENGER_COLLAB'),
-		'/online/?IM_COLLAB=0',
+		'/online/?IM_COLLAB',
 		[],
 		[
 			'menu_item_id' => 'menu_im_collab',
@@ -622,8 +622,16 @@ $arMenuB24[] = array(
 	""
 );
 
+if (\Bitrix\Intranet\Integration\Market\Label::isRenamedMarket())
+{
+	$itemLabel = GetMessage('TOP_MENU_MARKETPLACE_3_MSGVER_1');
+}
+else
+{
+	$itemLabel = GetMessage('TOP_MENU_MARKETPLACE_3');
+}
 $arMenuB24[] = array(
-	GetMessage("TOP_MENU_MARKETPLACE_3"),
+	$itemLabel,
 	SITE_DIR.Marketplace::getBoxMainDirectory(),
 	array(SITE_DIR.Marketplace::getBoxMainDirectory()),
 	array(

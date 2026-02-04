@@ -12,6 +12,7 @@ $APPLICATION->IncludeComponent(
 	[
 		'POPUP_COMPONENT_NAME' => 'bitrix:voximplant.statistic.detail',
 		'POPUP_COMPONENT_TEMPLATE_NAME' => '',
+		'USE_UI_TOOLBAR' => 'Y',
 		'POPUP_COMPONENT_PARAMS' => [
 			"COMPONENT_POPUP_TEMPLATE_NAME" => "",
 			"COMPONENT_PARAMS" => 	array("LIMIT" => "30")

@@ -1,0 +1,14 @@
+h2 {
+    margin-bottom: 20px;
+}
+
+.doctor {
+    display: flex;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+}

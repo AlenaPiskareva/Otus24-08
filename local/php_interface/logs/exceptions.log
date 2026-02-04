@@ -23,6 +23,7 @@ Division by zero (0)
 /home/c/cz54708/public_html/otus/divZero.php:12
 ----------
 
+<<<<<<< HEAD
 otus - 2026-05-06 13:04:26 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
 Undefined constant "SITE_TEMPLATE_PATH" (0)
 /home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
@@ -32,6 +33,17 @@ Undefined constant "SITE_TEMPLATE_PATH" (0)
 	/home/c/cz54708/public_html/bitrix/header.php:1
 #2: require_once(string)
 	/home/c/cz54708/public_html/otus/debug.php:2
+=======
+otus - 2025-10-22 16:27:19 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:27
+>>>>>>> 437a967 (ДЗ: Связывание моделей)
 #3: require_once(string)
 	/home/c/cz54708/public_html/local/php_interface/init.php:5
 #4: include_once(string)
@@ -39,6 +51,7 @@ Undefined constant "SITE_TEMPLATE_PATH" (0)
 #5: require_once(string)
 	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
 #6: require_once(string)
+<<<<<<< HEAD
 	/home/c/cz54708/public_html/bitrix/modules/main/services/ajax.php:40
 #7: require(string)
 	/home/c/cz54708/public_html/bitrix/services/main/ajax.php:1
@@ -197,6 +210,17 @@ Undefined constant "SITE_TEMPLATE_PATH" (0)
 
 otus - 2026-05-06 13:19:20 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [RuntimeException] 
 Could not start session because headers have already been sent. "/home/c/cz54708/public_html/otus/debug.php":19. (0)
+=======
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#8: require(string)
+	/home/c/cz54708/public_html/stream/index.php:11
+----------
+
+otus - 2025-10-22 16:28:21 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [RuntimeException] 
+Could not start session because headers have already been sent. "/home/c/cz54708/public_html/local/php_interface/init.php":1. (0)
+>>>>>>> 437a967 (ДЗ: Связывание моделей)
 /home/c/cz54708/public_html/bitrix/modules/main/lib/session/session.php:143
 #0: Bitrix\Main\Session\Session->start()
 	/home/c/cz54708/public_html/bitrix/modules/main/lib/session/kernelsessionproxy.php:47
@@ -205,6 +229,7 @@ Could not start session because headers have already been sent. "/home/c/cz54708
 #2: require_once(string)
 	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
 #3: require_once(string)
+<<<<<<< HEAD
 	/home/c/cz54708/public_html/index.php:8
 ----------
 
@@ -372,11 +397,1128 @@ Could not start session because headers have already been sent. "/home/c/cz54708
 otus - 2026-05-06 15:02:19 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
 Unterminated comment starting line 9 (0)
 /home/c/cz54708/public_html/otus/debug.php:9
+=======
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#5: require(string)
+	/home/c/cz54708/public_html/stream/index.php:11
+----------
+
+otus - 2025-10-22 16:28:23 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [RuntimeException] 
+Could not start session because headers have already been sent. "/home/c/cz54708/public_html/local/php_interface/init.php":1. (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/session/session.php:143
+#0: Bitrix\Main\Session\Session->start()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/session/kernelsessionproxy.php:47
+#1: Bitrix\Main\Session\KernelSessionProxy->start()
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#5: require(string)
+	/home/c/cz54708/public_html/stream/index.php:11
+----------
+
+otus - 2025-10-22 16:28:51 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [RuntimeException] 
+Could not start session because headers have already been sent. "/home/c/cz54708/public_html/local/php_interface/init.php":1. (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/session/session.php:143
+#0: Bitrix\Main\Session\Session->start()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/session/kernelsessionproxy.php:47
+#1: Bitrix\Main\Session\KernelSessionProxy->start()
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#5: require(string)
+	/home/c/cz54708/public_html/stream/index.php:11
+----------
+
+otus - 2025-10-22 16:31:56 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:27
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:6
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#8: require(string)
+	/home/c/cz54708/public_html/stream/index.php:11
+----------
+
+otus - 2025-10-22 16:32:18 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:27
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:5
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#8: require(string)
+	/home/c/cz54708/public_html/stream/index.php:11
+----------
+
+otus - 2025-10-22 16:34:04 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:27
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:4
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#8: require(string)
+	/home/c/cz54708/public_html/stream/index.php:11
+----------
+
+otus - 2025-10-22 22:24:01 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Otus\Models\Lists\DoctorsPropertyValuesTable" not found (0)
+/home/c/cz54708/public_html/doctors/index.php:21
+----------
+
+otus - 2025-10-22 22:29:32 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Otus\Models\Lists\DoctorsPropertyValuesTable" not found (0)
+/home/c/cz54708/public_html/doctors/index.php:21
+----------
+
+otus - 2025-10-22 22:58:52 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Otus\Models\Lists\DoctorsPropertyValuesTable" not found (0)
+/home/c/cz54708/public_html/doctors/index.php:21
+----------
+
+otus - 2025-10-22 23:00:01 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Otus\Models\Lists\DoctorsPropertyValuesTable" not found (0)
+/home/c/cz54708/public_html/doctors/index.php:21
+----------
+
+otus - 2025-10-22 23:00:05 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Otus\Models\Lists\DoctorsPropertyValuesTable" not found (0)
+/home/c/cz54708/public_html/doctors/index.php:21
+----------
+
+otus - 2025-10-22 23:06:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Failed opening required '/home/c/cz54708/public_html/local/php_interface/../app/Otus/autoload.php' (include_path='.:/opt/php82/share/pear') (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:5
+>>>>>>> 437a967 (ДЗ: Связывание моделей)
 #0: include_once
 	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
 #1: require_once(string)
 	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
 #2: require_once(string)
+<<<<<<< HEAD
 	/home/c/cz54708/public_html/index.php:8
+=======
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#4: require(string)
+	/home/c/cz54708/public_html/doctors/index.php:3
+----------
+
+otus - 2025-10-22 23:07:05 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Failed opening required '/home/c/cz54708/public_html/local/php_interfaceapp/Otus/autoload.php' (include_path='.:/opt/php82/share/pear') (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:5
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#4: require(string)
+	/home/c/cz54708/public_html/doctors/index.php:3
+----------
+
+otus - 2025-10-22 23:07:06 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Failed opening required '/home/c/cz54708/public_html/local/php_interfaceapp/Otus/autoload.php' (include_path='.:/opt/php82/share/pear') (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:5
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#4: require(string)
+	/home/c/cz54708/public_html/doctors/index.php:3
+----------
+
+otus - 2025-10-22 23:08:54 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Otus\Models\Lists\DoctorsPropertyValuesTable" not found (0)
+/home/c/cz54708/public_html/doctors/index.php:21
+----------
+
+otus - 2025-10-22 23:08:57 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Otus\Models\Lists\DoctorsPropertyValuesTable" not found (0)
+/home/c/cz54708/public_html/doctors/index.php:21
+----------
+
+otus - 2025-10-22 23:16:38 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2025-10-23 16:34:44 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2025-10-23 16:50:43 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2025-10-23 16:50:52 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2025-10-23 16:52:41 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#4: require(string)
+	/home/c/cz54708/public_html/crm/catalog/index.php:2
+#5: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/urlrewrite.php:128
+#6: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:2
+----------
+
+otus - 2025-10-23 16:52:48 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 16:53:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 16:53:48 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 16:54:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 16:54:48 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 16:56:08 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 16:57:20 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 16:58:20 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 16:59:20 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 17:00:20 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 17:01:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 17:02:28 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#4: require(string)
+	/home/c/cz54708/public_html/crm/catalog/index.php:2
+#5: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/urlrewrite.php:128
+#6: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:2
+----------
+
+otus - 2025-10-23 17:02:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/services/ajax.php:27
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/services/main/ajax.php:1
+----------
+
+otus - 2025-10-23 17:02:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 17:03:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix24\SDK\Core\CoreBuilder::withWebhookUrl() (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 17:03:48 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix24\SDK\Core\Configuration\Configuration" not found (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#4: require(string)
+	/home/c/cz54708/public_html/crm/catalog/index.php:2
+#5: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/urlrewrite.php:128
+#6: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:2
+----------
+
+otus - 2025-10-23 17:04:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix24\SDK\Core\Configuration\Configuration" not found (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 17:06:20 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix24\SDK\Core\Configuration\Configuration" not found (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 17:07:20 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix24\SDK\Core\Configuration\Configuration" not found (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-23 17:08:20 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix24\SDK\Core\Configuration\Configuration" not found (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:13
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2025-10-24 10:56:51 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2025-10-24 11:02:38 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2025-10-24 11:02:43 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2025-10-24 11:03:05 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Iblock\Elements\ElementDoctorsTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:2
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2025-10-24 11:08:47 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Iblock\Elements\ElementDoctorsTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:2
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2025-10-24 11:11:01 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2025-10-24 17:05:43 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2025-12-14 12:29:04 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [DivisionByZeroError] 
+Division by zero (0)
+/home/c/cz54708/public_html/otus/divZero.php:12
+----------
+
+otus - 2025-12-14 12:29:26 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [DivisionByZeroError] 
+Division by zero (0)
+/home/c/cz54708/public_html/otus/divZero.php:12
+----------
+
+otus - 2026-01-17 21:58:45 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-17 22:00:03 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [RuntimeException] 
+Could not start session because headers have already been sent. "/home/c/cz54708/public_html/doctors/indexLes.php":1. (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/session/session.php:143
+#0: Bitrix\Main\Session\Session->start()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/session/kernelsessionproxy.php:47
+#1: Bitrix\Main\Session\KernelSessionProxy->start()
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#5: require(string)
+	/home/c/cz54708/public_html/doctors/indexLes.php:4
+----------
+
+otus - 2026-01-17 22:00:08 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-25 22:38:00 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-25 22:39:17 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [RuntimeException] 
+Could not start session because headers have already been sent. "/home/c/cz54708/public_html/doctors/indexLes.php":1. (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/session/session.php:143
+#0: Bitrix\Main\Session\Session->start()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/session/kernelsessionproxy.php:47
+#1: Bitrix\Main\Session\KernelSessionProxy->start()
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#5: require(string)
+	/home/c/cz54708/public_html/doctors/indexLes.php:4
+----------
+
+otus - 2026-01-25 22:39:24 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-25 22:39:27 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-25 22:40:48 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-26 20:17:45 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\DB\ConnectionException] 
+Mysql connect error [localhost]: (2002) Connection refused (400)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqliconnection.php:86
+#0: Bitrix\Main\DB\MysqliConnection->connectInternal()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/data/connection.php:53
+#1: Bitrix\Main\Data\Connection->getResource()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/database.php:311
+#2: CAllDatabase->DoConnect()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/database.php:699
+#3: CAllDatabase->ForSql(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/sqlwhere.php:840
+#4: CAllSQLWhere->addStringFilter(array, boolean, string, string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/sqlwhere.php:405
+#5: CAllSQLWhere->GetQueryEx(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/sqlwhere.php:281
+#6: CAllSQLWhere->GetQuery(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2270
+#7: Bitrix\Main\ORM\Query\Query->buildWhere()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2508
+#8: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#9: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#10: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/site.php:144
+#11: Bitrix\Main\SiteTable::getByDomain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/httpcontext.php:97
+#12: Bitrix\Main\HttpContext->initializeCulture(NULL, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#13: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#14: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/services/ajax.php:27
+#15: require(string)
+	/home/c/cz54708/public_html/bitrix/services/main/ajax.php:1
+----------
+
+otus - 2026-01-27 22:39:26 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Models\Lists\CarsPropertyValuesTable" not found (0)
+/home/c/cz54708/public_html/cars/orm-custom-model.php:9
+----------
+
+otus - 2026-01-27 22:39:53 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\DB\SqlQueryException] 
+Mysql query error: (1146) Table 'cz54708_bitrix24.b_iblock_element_prop_s16' doesn't exist (400)
+SELECT 
+	`otus_models_lists_cars_property_values`.`IBLOCK_ELEMENT_ID` AS `ID`,
+	`otus_models_lists_cars_property_values_element`.`NAME` AS `NAME`,
+	`otus_models_lists_cars_property_values`.`PROPERTY_64` AS `CITY`,
+	`otus_models_lists_cars_property_values_element`.`ID` AS `UALIAS_0`
+FROM `b_iblock_element_prop_s16` `otus_models_lists_cars_property_values` 
+LEFT JOIN `b_iblock_element` `otus_models_lists_cars_property_values_element` ON `otus_models_lists_cars_property_values`.`IBLOCK_ELEMENT_ID` = `otus_models_lists_cars_property_values_element`.`ID`
+/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqlcommonconnection.php:415
+#0: Bitrix\Main\DB\MysqlCommonConnection->createQueryException(integer, string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqliconnection.php:149
+#1: Bitrix\Main\DB\MysqliConnection->queryInternal(string, array, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/connection.php:324
+#2: Bitrix\Main\DB\Connection->query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3601
+#3: Bitrix\Main\ORM\Query\Query->query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:972
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/cars/orm-custom-model.php:9
+----------
+
+otus - 2026-01-28 22:26:50 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-28 22:40:30 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `PROCEDURES` (PROCEDURES.ELEMENT.*) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1153
+#1: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#2: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#3: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#4: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/doctors/indexLes.php:9
+----------
+
+otus - 2026-01-30 12:11:15 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-30 12:11:20 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-30 12:11:56 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-01-30 12:28:01 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/doctors/indexLes.php:9
+----------
+
+otus - 2026-01-30 12:28:19 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `LATINITSA` (ELEMENT.LATINITSA) for \Bitrix\Iblock\Element Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/doctors/indexLes.php:9
+----------
+
+otus - 2026-02-02 22:35:54 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-02-02 22:35:55 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-02-02 22:44:23 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `LATINITSA` (LATINITSA) for \Otus\Models\Lists\ProceduresPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/doctors/indexLes.php:18
+----------
+
+otus - 2026-02-02 22:48:03 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\ProceduresPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/doctors/indexLes.php:18
+----------
+
+otus - 2026-02-02 22:55:25 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `COUNTRY` (COUNTRY) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1892
+#2: Bitrix\Main\ORM\Query\Query->addToOrderChain(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2495
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1017
+#5: Bitrix\Main\ORM\Query\Query->fetchAll()
+	/home/c/cz54708/public_html/doctors/indexLes.php:43
+----------
+
+otus - 2026-02-02 22:55:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `PROCEDURES_ID` (PROCEDURES_ID) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2794
+#2: Bitrix\Main\ORM\Query\Query->prepareJoinReference(array, string, string, string, string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2135
+#3: Bitrix\Main\ORM\Query\Query->buildJoinMap()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2498
+#4: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#5: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1017
+#6: Bitrix\Main\ORM\Query\Query->fetchAll()
+	/home/c/cz54708/public_html/doctors/indexLes.php:42
+----------
+
+otus - 2026-02-02 22:59:11 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "CarsTable" not found (0)
+/home/c/cz54708/public_html/doctors/indexLes.php:28
+----------
+
+otus - 2026-02-02 22:59:32 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Models\Lists\ProceduresPropertyValuesTable" not found (0)
+/home/c/cz54708/public_html/doctors/indexLes.php:42
+----------
+
+otus - 2026-02-02 23:00:29 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\ArgumentException] 
+Alias "PROCEDURES" matches already existing field "PROCEDURES" of initial entity "\Otus\Models\Lists\DoctorsPropertyValues". Please choose another name for alias. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1281
+#0: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#1: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#2: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1017
+#3: Bitrix\Main\ORM\Query\Query->fetchAll()
+	/home/c/cz54708/public_html/doctors/indexLes.php:46
+----------
+
+otus - 2026-02-02 23:03:15 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `PROCEDURES_ID` (PROCEDURES_ID) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2794
+#2: Bitrix\Main\ORM\Query\Query->prepareJoinReference(array, string, string, string, string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2135
+#3: Bitrix\Main\ORM\Query\Query->buildJoinMap()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2498
+#4: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#5: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1017
+#6: Bitrix\Main\ORM\Query\Query->fetchAll()
+	/home/c/cz54708/public_html/doctors/indexLes.php:46
+----------
+
+otus - 2026-02-02 23:07:24 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Models\Lists\DoctorsPropertyValues Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/doctors/index.php:30
+----------
+
+otus - 2026-02-02 23:21:08 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [TypeError] 
+htmlspecialchars(): Argument #1 ($string) must be of type string, array given (0)
+/home/c/cz54708/public_html/doctors/indexLes.php:45
+#0: htmlspecialchars(array)
+	/home/c/cz54708/public_html/doctors/indexLes.php:45
+----------
+
+otus - 2026-02-02 23:21:12 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [TypeError] 
+htmlspecialchars(): Argument #1 ($string) must be of type string, array given (0)
+/home/c/cz54708/public_html/doctors/indexLes.php:45
+#0: htmlspecialchars(array)
+	/home/c/cz54708/public_html/doctors/indexLes.php:45
+----------
+
+otus - 2026-02-02 23:23:15 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "\Otus\Models\Lists\DoctorsPropertyValuesMultipleTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:123
+#0: Bitrix\Main\ORM\Entity::getInstanceDirect(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:108
+#1: Bitrix\Main\ORM\Entity::getInstance(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/fields/relations/relation.php:83
+#2: Bitrix\Main\ORM\Fields\Relations\Relation->getRefEntity()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:241
+#3: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1153
+#4: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#5: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#6: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#7: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/doctors/indexLes.php:22
+>>>>>>> 437a967 (ДЗ: Связывание моделей)
 ----------
 

@@ -1,5 +1,21 @@
 <?php
 $arUrlRewrite=array (
+  154 => 
+  array (
+    'CONDITION' => '#^/pub/annuals/([0-9a-zA-Z~]+)/#',
+    'RULE' => 'shortCode=$1',
+    'ID' => NULL,
+    'PATH' => '/pub/annual_summary.php',
+    'SORT' => 50,
+  ),
+  155 => 
+  array (
+    'CONDITION' => '#^/pub/annual_summary/([0-9a-z\\.]+)/([0-9a-z\\.\\_]+)/\\?user_lang=[a-z]+#',
+    'RULE' => 'signedId=$1&signedType=$2',
+    'ID' => NULL,
+    'PATH' => '/pub/annual_summary.php',
+    'SORT' => 60,
+  ),
   4 => 
   array (
     'CONDITION' => '#^/docs/pub/(?<hash>[0-9a-f]{32})/(?<action>[0-9a-zA-Z]+)/\\?#',
@@ -24,12 +40,28 @@ $arUrlRewrite=array (
     'PATH' => '/pub/calendar_event.php',
     'SORT' => 100,
   ),
+  150 => 
+  array (
+    'CONDITION' => '#^/disk/file/(?<unique_code>[0-9a-zA-Z]{20})/edit(\\/?)#',
+    'RULE' => 'action=disk.api.unifiedlinkcontroller.edit&uniqueCode=$1&',
+    'ID' => NULL,
+    'PATH' => '/bitrix/services/main/ajax.php',
+    'SORT' => 100,
+  ),
   5 => 
   array (
     'CONDITION' => '#^/disk/(?<action>[0-9a-zA-Z]+)/(?<fileId>[0-9]+)/\\?#',
     'RULE' => 'action=$1&fileId=$2&',
     'ID' => 'bitrix:disk.services',
     'PATH' => '/bitrix/services/disk/index.php',
+    'SORT' => 100,
+  ),
+  151 => 
+  array (
+    'CONDITION' => '#^/disk/file/(?<unique_code>[0-9a-zA-Z]{20})(\\/?)#',
+    'RULE' => 'action=disk.api.unifiedlinkcontroller.view&uniqueCode=$1&',
+    'ID' => NULL,
+    'PATH' => '/bitrix/services/main/ajax.php',
     'SORT' => 100,
   ),
   74 => 
@@ -352,14 +384,6 @@ $arUrlRewrite=array (
     'PATH' => '/crm/configs/automation/index.php',
     'SORT' => 100,
   ),
-  60 => 
-  array (
-    'CONDITION' => '#^/shop/import/instagram/#',
-    'RULE' => '',
-    'ID' => 'bitrix:crm.order.import.instagram',
-    'PATH' => '/shop/import/instagram/index.php',
-    'SORT' => 100,
-  ),
   82 => 
   array (
     'CONDITION' => '#^/shop/documents-stores/#',
@@ -398,6 +422,14 @@ $arUrlRewrite=array (
     'RULE' => '',
     'ID' => '',
     'PATH' => '/marketing/config/role.php',
+    'SORT' => 100,
+  ),
+  152 => 
+  array (
+    'CONDITION' => '#^/task/comments/([0-9]+)#',
+    'RULE' => 'taskId=$1',
+    'ID' => NULL,
+    'PATH' => '/tasks/comments.php',
     'SORT' => 100,
   ),
   2 => 
@@ -478,6 +510,14 @@ $arUrlRewrite=array (
     'RULE' => '',
     'ID' => '',
     'PATH' => '/marketing/template.php',
+    'SORT' => 100,
+  ),
+  149 => 
+  array (
+    'CONDITION' => '#^/bi/unused_elements/#',
+    'RULE' => '',
+    'ID' => 'bitrix:biconnector.apachesuperset.workspace_analytic.controller',
+    'PATH' => '/bi/unused_elements/index.php',
     'SORT' => 100,
   ),
   12 => 
@@ -1064,6 +1104,14 @@ $arUrlRewrite=array (
     'PATH' => '/crm/deal/index.php',
     'SORT' => 100,
   ),
+  153 => 
+  array (
+    'CONDITION' => '#^vibe/edit/#',
+    'RULE' => '',
+    'ID' => 'bitrix:landing.start',
+    'PATH' => 'vibe/edit/index.php',
+    'SORT' => 100,
+  ),
   78 => 
   array (
     'CONDITION' => '#^/booking/#',
@@ -1094,14 +1142,6 @@ $arUrlRewrite=array (
     'RULE' => '',
     'ID' => 'bitrix:socialnetwork.spaces',
     'PATH' => '/spaces/index.php',
-    'SORT' => 100,
-  ),
-  128 => 
-  array (
-    'CONDITION' => '#^/crm/ml/#',
-    'RULE' => '',
-    'ID' => 'bitrix:crm.ml',
-    'PATH' => '/crm/ml/index.php',
     'SORT' => 100,
   ),
   44 => 

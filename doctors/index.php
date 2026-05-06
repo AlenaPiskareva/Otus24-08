@@ -47,7 +47,7 @@ $procedures = DoctorsTable::getList([
 
     <?php if ($procedures): ?>
         <ul>
-            <?php foreach ($procedures as $procedure): ?>s
+            <?php foreach ($procedures as $procedure): ?>
                 <?foreach ($procedure['PROCEDURE_NAME'] as $procedureName): ?>
                     <li><?=$procedureName?></li>
                 <?php endforeach; ?>

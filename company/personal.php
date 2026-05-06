@@ -4,16 +4,20 @@
  */
 
 use Bitrix\Intranet\Integration\Wizards\Portal\Ids;
+use Bitrix\Intranet\Internal\Provider\Profile\ProfileUserFieldComponentConfig;
 
 require($_SERVER['DOCUMENT_ROOT'].'/bitrix/header.php');
 IncludeModuleLangFile($_SERVER['DOCUMENT_ROOT'].'/bitrix/modules/intranet/public/company/personal.php');
 $APPLICATION->SetTitle(GetMessage('COMPANY_TITLE'));
 \CModule::IncludeModule('intranet');
-?><?php
+
+$fieldConfig = (new ProfileUserFieldComponentConfig(false))->get();
+
 $APPLICATION->IncludeComponent(
 	'bitrix:socialnetwork_user',
 	'.default',
 	[
+		...$fieldConfig,
 		'ITEM_DETAIL_COUNT' => '32',
 		'ITEM_MAIN_COUNT' => '6',
 		'NAME_TEMPLATE' => '',
@@ -48,88 +52,7 @@ $APPLICATION->IncludeComponent(
 		'HIDE_OWNER_IN_TITLE' => 'Y',
 		'SHOW_RATING' => '',
 		'RATING_TYPE' => '',
-		'USER_FIELDS_MAIN' => [
-			0 => 'LAST_LOGIN',
-			1 => 'PERSONAL_PROFESSION',
-			2 => 'WORK_POSITION',
-		],
-		'USER_PROPERTY_MAIN' => [
-			0 => 'UF_DEPARTMENT',
-		],
-		'USER_FIELDS_CONTACT' => [
-			0 => 'EMAIL',
-			1 => 'PERSONAL_WWW',
-			2 => 'PERSONAL_ICQ',
-			3 => 'PERSONAL_PHONE',
-			4 => 'PERSONAL_FAX',
-			5 => 'PERSONAL_MOBILE',
-			6 => 'WORK_WWW',
-			7 => 'WORK_PHONE',
-			8 => 'WORK_FAX',
-		],
-		'USER_PROPERTY_CONTACT' => [
-			0 => 'UF_PHONE_INNER',
-			1 => 'UF_SKYPE',
-			2 => 'UF_TWITTER',
-			3 => 'UF_FACEBOOK',
-			4 => 'UF_LINKEDIN',
-			5 => 'UF_XING',
-		],
-		'USER_FIELDS_PERSONAL' => [
-			0 => 'PERSONAL_BIRTHDAY',
-			1 => 'PERSONAL_GENDER',
-		],
-		'USER_PROPERTY_PERSONAL' => [
-			0 => 'UF_SKILLS',
-			1 => 'UF_INTERESTS',
-			2 => 'UF_WEB_SITES',
-		],
 		'AJAX_LONG_TIMEOUT' => '60',
-		'EDITABLE_FIELDS' => [
-			0 => 'LOGIN',
-			1 => 'NAME',
-			2 => 'SECOND_NAME',
-			3 => 'LAST_NAME',
-			4 => 'EMAIL',
-			5 => 'PASSWORD',
-			6 => 'PERSONAL_BIRTHDAY',
-			7 => 'PERSONAL_WWW',
-			8 => 'PERSONAL_ICQ',
-			9 => 'PERSONAL_GENDER',
-			10 => 'PERSONAL_PHOTO',
-			11 => 'PERSONAL_PHONE',
-			12 => 'PERSONAL_FAX',
-			13 => 'PERSONAL_MOBILE',
-			14 => 'PERSONAL_COUNTRY',
-			15 => 'PERSONAL_STATE',
-			16 => 'PERSONAL_CITY',
-			17 => 'PERSONAL_ZIP',
-			18 => 'PERSONAL_STREET',
-			19 => 'PERSONAL_MAILBOX',
-			20 => 'WORK_PHONE',
-			21 => 'FORUM_SHOW_NAME',
-			22 => 'FORUM_DESCRIPTION',
-			23 => 'FORUM_INTERESTS',
-			24 => 'FORUM_SIGNATURE',
-			25 => 'FORUM_AVATAR',
-			26 => 'FORUM_HIDE_FROM_ONLINE',
-			27 => 'FORUM_SUBSC_GET_MY_MESSAGE',
-			28 => 'BLOG_ALIAS',
-			29 => 'BLOG_DESCRIPTION',
-			30 => 'BLOG_INTERESTS',
-			31 => 'BLOG_AVATAR',
-			32 => 'UF_PHONE_INNER',
-			33 => 'UF_SKYPE',
-			34 => 'TIME_ZONE',
-			35 => 'UF_TWITTER',
-			36 => 'UF_FACEBOOK',
-			37 => 'UF_LINKEDIN',
-			38 => 'UF_XING',
-			39 => 'UF_SKILLS',
-			40 => 'UF_INTERESTS',
-			41 => 'UF_WEB_SITES',
-			42 => 'WORK_POSITION',
-		],
 		'SHOW_YEAR' => 'M',
 		'USER_FIELDS_SEARCH_SIMPLE' => [
 			0 => 'PERSONAL_GENDER',

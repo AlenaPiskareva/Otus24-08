@@ -1522,3 +1522,1527 @@ Class "\Otus\Models\Lists\DoctorsPropertyValuesMultipleTable" not found (0)
 >>>>>>> 437a967 (ДЗ: Связывание моделей)
 ----------
 
+otus - 2026-02-05 12:06:57 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Iblock\Elements\ElementDoctorsTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:2
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-02-05 12:07:02 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Iblock\Elements\ElementDoctorsTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:2
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-02-05 12:07:08 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Iblock\Elements\ElementDoctorsTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:3
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-02-05 12:07:14 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Iblock\Elements\ElementDoctorsTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-02-05 12:07:19 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Iblock\Elements\ElementDoctorsTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-02-05 16:38:56 - Host: cz54708.tw1.ru - UNKNOWN - [Error] 
+Failed opening required '/home/c/cz54708/public_html/bitrix/modules/main/lib/exception.php' (include_path='.:/opt/php82/share/pear') (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:369
+#0: Bitrix\Main\Loader::autoLoad(string)
+	/home/c/cz54708/public_html/bitrix/modules/tasks/lib/exception.php:21
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:433
+#2: Bitrix\Main\Loader::autoLoad(string)
+	/home/c/cz54708/public_html/bitrix/modules/tasks/tools.php:9
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/tasks/include.php:12
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:187
+#5: Bitrix\Main\Loader::includeModuleInternal(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:143
+#6: Bitrix\Main\Loader::includeModule(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:173
+#7: Bitrix\Main\Loader::requireModule(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Config/QueueConfig.php:35
+#8: Bitrix\Main\Messenger\Internals\Config\QueueConfig->createReceiver()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Worker.php:37
+#9: Bitrix\Main\Messenger\Internals\Worker->process()
+	
+#10: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#11: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#12: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#13: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3703
+#14: CAllMain::FinalActions(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_admin_after.php:55
+#15: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/update_system_call.php:367
+#16: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/update_system_call.php:2
+----------
+
+otus - 2026-02-05 16:38:56 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Failed opening required '/home/c/cz54708/public_html/bitrix/modules/main/lib/exception.php' (include_path='.:/opt/php82/share/pear') (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:369
+#0: Bitrix\Main\Loader::autoLoad(string)
+	/home/c/cz54708/public_html/bitrix/modules/tasks/lib/exception.php:21
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:433
+#2: Bitrix\Main\Loader::autoLoad(string)
+	/home/c/cz54708/public_html/bitrix/modules/tasks/tools.php:9
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/tasks/include.php:12
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:187
+#5: Bitrix\Main\Loader::includeModuleInternal(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:143
+#6: Bitrix\Main\Loader::includeModule(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/loader.php:173
+#7: Bitrix\Main\Loader::requireModule(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Config/QueueConfig.php:35
+#8: Bitrix\Main\Messenger\Internals\Config\QueueConfig->createReceiver()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Worker.php:37
+#9: Bitrix\Main\Messenger\Internals\Worker->process()
+	
+#10: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#11: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#12: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#13: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3703
+#14: CAllMain::FinalActions(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_admin_after.php:55
+#15: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/update_system_call.php:367
+#16: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/update_system_call.php:2
+----------
+
+otus - 2026-02-05 16:43:16 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:7
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-05 16:46:06 - Host: cz54708.tw1.ru - UNKNOWN - [Bitrix\Main\DB\SqlQueryException] 
+Mysql query error: (2006) MySQL server has gone away (400)
+SELECT RELEASE_LOCK('f8cb1e4d6bfb9ead5dca448bc3af980359aba3bec0eea4fb0b2c7bbca56aadbc') as L
+/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqlcommonconnection.php:417
+#0: Bitrix\Main\DB\MysqlCommonConnection->createQueryException(integer, string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqliconnection.php:149
+#1: Bitrix\Main\DB\MysqliConnection->queryInternal(string, array, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/connection.php:324
+#2: Bitrix\Main\DB\Connection->query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqlcommonconnection.php:322
+#3: Bitrix\Main\DB\MysqlCommonConnection->unlock(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Storage/Db/DbStorage.php:103
+#4: Bitrix\Main\Messenger\Internals\Storage\Db\DbStorage->unlock()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Storage/Db/DbStorage.php:33
+#5: Bitrix\Main\Messenger\Internals\Storage\Db\DbStorage->__destruct()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/BrokerManager.php:197
+#6: Bitrix\Main\Messenger\Internals\BrokerManager->initBroker(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/BrokerManager.php:146
+#7: Bitrix\Main\Messenger\Internals\BrokerManager->getBroker(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Config/QueueConfig.php:58
+#8: Bitrix\Main\Messenger\Internals\Config\QueueConfig->createReceiver()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Worker.php:37
+#9: Bitrix\Main\Messenger\Internals\Worker->process()
+	
+#10: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#11: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#12: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#13: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3702
+#14: CMain::FinalActions()
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/checklist.php:138
+#15: require(string)
+	/home/c/cz54708/public_html/bitrix/admin/checklist.php:2
+----------
+Previous exception: [Bitrix\Main\DB\SqlQueryException] 
+Mysql query error: (2006) MySQL server has gone away (400)
+SELECT 
+	`main_messenger_internals_storage_db_model_messenger_message`.`ID` AS `ID`,
+	`main_messenger_internals_storage_db_model_messenger_message`.`QUEUE_ID` AS `QUEUE_ID`,
+	`main_messenger_internals_storage_db_model_messenger_message`.`ITEM_ID` AS `ITEM_ID`,
+	`main_messenger_internals_storage_db_model_messenger_message`.`CLASS` AS `CLASS`,
+	`main_messenger_internals_storage_db_model_messenger_message`.`PAYLOAD` AS `PAYLOAD`,
+	`main_messenger_internals_storage_db_model_messenger_message`.`CREATED_AT` AS `CREATED_AT`,
+	`main_messenger_internals_storage_db_model_messenger_message`.`UPDATED_AT` AS `UPDATED_AT`,
+	`main_messenger_internals_storage_db_model_messenger_message`.`TTL` AS `TTL`,
+	`main_messenger_internals_storage_db_model_messenger_message`.`AVAILABLE_AT` AS `AVAILABLE_AT`,
+	`main_messenger_internals_storage_db_model_messenger_message`.`STATUS` AS `STATUS`
+FROM `b_main_messenger_message` `main_messenger_internals_storage_db_model_messenger_message` 
+
+WHERE `main_messenger_internals_storage_db_model_messenger_message`.`STATUS` = 'processing' AND `main_messenger_internals_storage_db_model_messenger_message`.`UPDATED_AT` < '2026-02-03 16:46:06'
+ORDER BY `CREATED_AT` ASC
+/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqlcommonconnection.php:417
+#0: Bitrix\Main\DB\MysqlCommonConnection->createQueryException(integer, string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqliconnection.php:149
+#1: Bitrix\Main\DB\MysqliConnection->queryInternal(string, array, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/connection.php:324
+#2: Bitrix\Main\DB\Connection->query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3601
+#3: Bitrix\Main\ORM\Query\Query->query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:972
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1052
+#5: Bitrix\Main\ORM\Query\Query->fetchCollection()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Storage/Db/MessageRepository.php:128
+#6: Bitrix\Main\Messenger\Internals\Storage\Db\MessageRepository->getStaleMessages()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Storage/Db/DbStorage.php:113
+#7: Bitrix\Main\Messenger\Internals\Storage\Db\DbStorage->unlockStaleMessages()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Broker/DbBroker.php:42
+#8: Bitrix\Main\Messenger\Internals\Broker\DbBroker->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/BrokerManager.php:197
+#9: Bitrix\Main\Messenger\Internals\BrokerManager->initBroker(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/BrokerManager.php:146
+#10: Bitrix\Main\Messenger\Internals\BrokerManager->getBroker(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Config/QueueConfig.php:58
+#11: Bitrix\Main\Messenger\Internals\Config\QueueConfig->createReceiver()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Worker.php:37
+#12: Bitrix\Main\Messenger\Internals\Worker->process()
+	
+#13: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#14: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#15: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#16: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3702
+#17: CMain::FinalActions()
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/checklist.php:138
+#18: require(string)
+	/home/c/cz54708/public_html/bitrix/admin/checklist.php:2
+----------
+
+otus - 2026-02-05 16:46:06 - Host: cz54708.tw1.ru - UNKNOWN - [Bitrix\Main\DB\SqlQueryException] 
+Mysql query error: (2006) MySQL server has gone away (400)
+
+			SELECT 'x'
+			FROM b_agent
+			WHERE
+				ACTIVE = 'Y'
+				AND NEXT_EXEC <= NOW()
+				AND (DATE_CHECK IS NULL OR DATE_CHECK <= NOW())
+				
+			LIMIT 1
+		
+/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqlcommonconnection.php:417
+#0: Bitrix\Main\DB\MysqlCommonConnection->createQueryException(integer, string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/database.php:670
+#1: CAllDatabase->Query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/agent.php:404
+#2: CAgent::ExecuteAgents()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/agent.php:357
+#3: CAgent::CheckAgents()
+	
+#4: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#5: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#6: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#7: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3702
+#8: CMain::FinalActions()
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/checklist.php:138
+#9: require(string)
+	/home/c/cz54708/public_html/bitrix/admin/checklist.php:2
+----------
+
+otus - 2026-02-05 16:46:06 - Host: cz54708.tw1.ru - UNKNOWN - [Bitrix\Main\DB\SqlQueryException] 
+Mysql query error: (2006) MySQL server has gone away (400)
+SELECT 
+	`main_data_internal_cache_clean_path`.`ID` AS `ID`,
+	`main_data_internal_cache_clean_path`.`PREFIX` AS `PREFIX`
+FROM `b_cache_clean_path` `main_data_internal_cache_clean_path` 
+
+WHERE `main_data_internal_cache_clean_path`.`CLEAN_FROM` <= '2026-02-05 16:46:06' AND `main_data_internal_cache_clean_path`.`CLUSTER_GROUP` = 0
+LIMIT 0, 11
+
+/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqlcommonconnection.php:417
+#0: Bitrix\Main\DB\MysqlCommonConnection->createQueryException(integer, string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqliconnection.php:149
+#1: Bitrix\Main\DB\MysqliConnection->queryInternal(string, array, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/connection.php:324
+#2: Bitrix\Main\DB\Connection->query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3601
+#3: Bitrix\Main\ORM\Query\Query->query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:972
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/data/cacheenginefiles.php:515
+#5: Bitrix\Main\Data\CacheEngineFiles->delayedDelete()
+	
+#6: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#7: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#8: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#9: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3702
+#10: CMain::FinalActions()
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/checklist.php:138
+#11: require(string)
+	/home/c/cz54708/public_html/bitrix/admin/checklist.php:2
+----------
+
+otus - 2026-02-05 16:46:06 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\DB\SqlQueryException] 
+Mysql query error: (2006) MySQL server has gone away (400)
+SELECT 
+	`main_data_internal_cache_clean_path`.`ID` AS `ID`,
+	`main_data_internal_cache_clean_path`.`PREFIX` AS `PREFIX`
+FROM `b_cache_clean_path` `main_data_internal_cache_clean_path` 
+
+WHERE `main_data_internal_cache_clean_path`.`CLEAN_FROM` <= '2026-02-05 16:46:06' AND `main_data_internal_cache_clean_path`.`CLUSTER_GROUP` = 0
+LIMIT 0, 11
+
+/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqlcommonconnection.php:417
+#0: Bitrix\Main\DB\MysqlCommonConnection->createQueryException(integer, string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/mysqliconnection.php:149
+#1: Bitrix\Main\DB\MysqliConnection->queryInternal(string, array, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/db/connection.php:324
+#2: Bitrix\Main\DB\Connection->query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3601
+#3: Bitrix\Main\ORM\Query\Query->query(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:972
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/data/cacheenginefiles.php:515
+#5: Bitrix\Main\Data\CacheEngineFiles->delayedDelete()
+	
+#6: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#7: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#8: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#9: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3702
+#10: CMain::FinalActions()
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/checklist.php:138
+#11: require(string)
+	/home/c/cz54708/public_html/bitrix/admin/checklist.php:2
+----------
+
+otus - 2026-02-05 18:49:57 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#6: require(string)
+	/home/c/cz54708/public_html/doctors/index.php:2
+----------
+
+otus - 2026-02-05 18:49:59 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#6: require(string)
+	/home/c/cz54708/public_html/doctors/index.php:2
+----------
+
+otus - 2026-02-06 10:44:26 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-02-06 14:20:30 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-02-06 19:58:03 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#6: require(string)
+	/home/c/cz54708/public_html/stream/index.php:11
+----------
+
+otus - 2026-02-06 19:58:19 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-02-06 19:58:42 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:7
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 19:58:43 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:7
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 19:59:02 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Service\TemplateService" not found (0)
+/home/c/cz54708/public_html/bitrix/templates/login/header.php:27
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#1: include(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:320
+#2: CMain->AuthForm(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:7
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 20:11:36 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Integration\Security\OtpSettings" not found (0)
+/home/c/cz54708/public_html/bitrix/components/bitrix/intranet.otp.info/class.php:29
+#0: CIntranetOtpInfoComponent->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/component.php:653
+#1: CBitrixComponent->includeComponent(string, array, NULL, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:1188
+#2: CMain->IncludeComponent(string, string, array)
+	/home/c/cz54708/public_html/bitrix/templates/bitrix24/footer.php:162
+#3: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#4: require(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#6: require(string)
+	/home/c/cz54708/public_html/stream/index.php:255
+----------
+
+otus - 2026-02-06 20:11:40 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Integration\Security\OtpSettings" not found (0)
+/home/c/cz54708/public_html/bitrix/components/bitrix/intranet.otp.info/class.php:29
+#0: CIntranetOtpInfoComponent->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/component.php:653
+#1: CBitrixComponent->includeComponent(string, array, NULL, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:1188
+#2: CMain->IncludeComponent(string, string, array)
+	/home/c/cz54708/public_html/bitrix/templates/bitrix24/footer.php:162
+#3: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#4: require(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:20
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 20:11:40 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Integration\Security\OtpSettings" not found (0)
+/home/c/cz54708/public_html/bitrix/components/bitrix/intranet.otp.info/class.php:29
+#0: CIntranetOtpInfoComponent->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/component.php:653
+#1: CBitrixComponent->includeComponent(string, array, NULL, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:1188
+#2: CMain->IncludeComponent(string, string, array)
+	/home/c/cz54708/public_html/bitrix/templates/bitrix24/footer.php:162
+#3: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#4: require(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:20
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 20:11:41 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Integration\Security\OtpSettings" not found (0)
+/home/c/cz54708/public_html/bitrix/components/bitrix/intranet.otp.info/class.php:29
+#0: CIntranetOtpInfoComponent->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/component.php:653
+#1: CBitrixComponent->includeComponent(string, array, NULL, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:1188
+#2: CMain->IncludeComponent(string, string, array)
+	/home/c/cz54708/public_html/bitrix/templates/bitrix24/footer.php:162
+#3: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#4: require(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:20
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 20:11:42 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Integration\Security\OtpSettings" not found (0)
+/home/c/cz54708/public_html/bitrix/components/bitrix/intranet.otp.info/class.php:29
+#0: CIntranetOtpInfoComponent->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/component.php:653
+#1: CBitrixComponent->includeComponent(string, array, NULL, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:1188
+#2: CMain->IncludeComponent(string, string, array)
+	/home/c/cz54708/public_html/bitrix/templates/bitrix24/footer.php:162
+#3: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#4: require(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:20
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 20:11:42 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Integration\Security\OtpSettings" not found (0)
+/home/c/cz54708/public_html/bitrix/components/bitrix/intranet.otp.info/class.php:29
+#0: CIntranetOtpInfoComponent->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/component.php:653
+#1: CBitrixComponent->includeComponent(string, array, NULL, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:1188
+#2: CMain->IncludeComponent(string, string, array)
+	/home/c/cz54708/public_html/bitrix/templates/bitrix24/footer.php:162
+#3: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#4: require(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:20
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 20:12:07 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Integration\Security\OtpSettings" not found (0)
+/home/c/cz54708/public_html/bitrix/components/bitrix/intranet.otp.info/class.php:29
+#0: CIntranetOtpInfoComponent->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/component.php:653
+#1: CBitrixComponent->includeComponent(string, array, NULL, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:1188
+#2: CMain->IncludeComponent(string, string, array)
+	/home/c/cz54708/public_html/bitrix/templates/bitrix24/footer.php:162
+#3: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#4: require(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:20
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 20:12:09 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Intranet\Internal\Integration\Security\OtpSettings" not found (0)
+/home/c/cz54708/public_html/bitrix/components/bitrix/intranet.otp.info/class.php:29
+#0: CIntranetOtpInfoComponent->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/component.php:653
+#1: CBitrixComponent->includeComponent(string, array, NULL, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:1188
+#2: CMain->IncludeComponent(string, string, array)
+	/home/c/cz54708/public_html/bitrix/templates/bitrix24/footer.php:162
+#3: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#4: require(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#6: require(string)
+	/home/c/cz54708/public_html/404.php:20
+#7: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-02-06 20:16:38 - Host: cz54708.tw1.ru - UNKNOWN - [Error] 
+Call to undefined method Bitrix\Main\Messenger\Internals\Storage\Db\DbStorage::unlockStaleMessages() (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Broker/DbBroker.php:42
+#0: Bitrix\Main\Messenger\Internals\Broker\DbBroker->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/BrokerManager.php:197
+#1: Bitrix\Main\Messenger\Internals\BrokerManager->initBroker(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/BrokerManager.php:146
+#2: Bitrix\Main\Messenger\Internals\BrokerManager->getBroker(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Config/QueueConfig.php:58
+#3: Bitrix\Main\Messenger\Internals\Config\QueueConfig->createReceiver()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Worker.php:59
+#4: Bitrix\Main\Messenger\Internals\Worker->process()
+	
+#5: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#6: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#7: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#8: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3706
+#9: CMain::FinalActions(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_admin_after.php:55
+#10: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/update_system_call.php:367
+#11: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/update_system_call.php:2
+----------
+
+otus - 2026-02-06 20:16:39 - Host: cz54708.tw1.ru - UNKNOWN - [Bitrix\Main\SystemException] 
+Error in agent \Bitrix\Tasks\V2\Infrastructure\Agent\Reminder::execute();. (0)
+/home/c/cz54708/public_html/bitrix/modules/main/classes/general/agent.php:516
+#0: CAgent::ExecuteAgents()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/agent.php:357
+#1: CAgent::CheckAgents()
+	
+#2: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#3: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#4: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#5: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3706
+#6: CMain::FinalActions(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_admin_after.php:55
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/update_system_call.php:367
+#8: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/update_system_call.php:2
+----------
+Previous exception: [Bitrix\Main\ObjectNotFoundException@anonymous /home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:153$2] 
+Could not find service by code Bitrix\Tasks\V2\Internal\Repository\SubTaskRepositoryInterface. (510)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:153
+#0: Bitrix\Main\DI\ServiceLocator->buildNotFoundException(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:183
+#1: Bitrix\Main\DI\ServiceLocator->resolveClass(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:139
+#2: Bitrix\Main\DI\ServiceLocator->get(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:281
+#3: Bitrix\Main\DI\ServiceLocator->resolveConstructorDependencies(array, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:313
+#4: Bitrix\Main\DI\ServiceLocator->createObjectWithFullConstruct(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:192
+#5: Bitrix\Main\DI\ServiceLocator->createItemByClassName(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:176
+#6: Bitrix\Main\DI\ServiceLocator->resolveInterfaceOrAbstractClass(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:135
+#7: Bitrix\Main\DI\ServiceLocator->get(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:281
+#8: Bitrix\Main\DI\ServiceLocator->resolveConstructorDependencies(array, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:313
+#9: Bitrix\Main\DI\ServiceLocator->createObjectWithFullConstruct(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:192
+#10: Bitrix\Main\DI\ServiceLocator->createItemByClassName(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:185
+#11: Bitrix\Main\DI\ServiceLocator->resolveClass(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/di/servicelocator.php:139
+#12: Bitrix\Main\DI\ServiceLocator->get(string)
+	/home/c/cz54708/public_html/bitrix/modules/tasks/lib/DI/AbstractContainer.php:37
+#13: Bitrix\Tasks\DI\AbstractContainer->get(string)
+	/home/c/cz54708/public_html/bitrix/modules/tasks/lib/V2/Internal/DI/Container.php:177
+#14: Bitrix\Tasks\V2\Internal\DI\Container->getReminderService()
+	/home/c/cz54708/public_html/bitrix/modules/tasks/lib/V2/Infrastructure/Agent/Reminder.php:29
+#15: Bitrix\Tasks\V2\Infrastructure\Agent\Reminder::execute()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/agent.php(508) : eval()'d code:1
+#16: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/agent.php:508
+#17: CAgent::ExecuteAgents()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/agent.php:357
+#18: CAgent::CheckAgents()
+	
+#19: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#20: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#21: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#22: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3706
+#23: CMain::FinalActions(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_admin_after.php:55
+#24: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/update_system_call.php:367
+#25: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/update_system_call.php:2
+----------
+
+otus - 2026-02-06 20:16:42 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix\Main\Messenger\Internals\Storage\Db\DbStorage::unlockStaleMessages() (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Broker/DbBroker.php:42
+#0: Bitrix\Main\Messenger\Internals\Broker\DbBroker->__construct(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/BrokerManager.php:197
+#1: Bitrix\Main\Messenger\Internals\BrokerManager->initBroker(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/BrokerManager.php:146
+#2: Bitrix\Main\Messenger\Internals\BrokerManager->getBroker(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Config/QueueConfig.php:58
+#3: Bitrix\Main\Messenger\Internals\Config\QueueConfig->createReceiver()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/Messenger/Internals/Worker.php:59
+#4: Bitrix\Main\Messenger\Internals\Worker->process()
+	
+#5: call_user_func_array(array, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:845
+#6: Bitrix\Main\Application->runBackgroundJobs()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:380
+#7: Bitrix\Main\Application->terminate(integer)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/application.php:332
+#8: Bitrix\Main\Application->end()
+	/home/c/cz54708/public_html/bitrix/modules/main/classes/general/main.php:3706
+#9: CMain::FinalActions(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_admin_after.php:55
+#10: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/update_system_call.php:367
+#11: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/update_system_call.php:2
+----------
+
+otus - 2026-03-24 16:42:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\ArgumentException] 
+String expected, but `boolean` is given. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:212
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(boolean, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1876
+#2: Bitrix\Main\ORM\Query\Query->addToGroupChain(boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2490
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/crm-contact-read-example-d7.php:39
+----------
+
+otus - 2026-03-25 23:18:59 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [TypeError] 
+Bitrix\Crm\Service\Factory::getItem(): Argument #1 ($id) must be of type int, null given, called in /home/c/cz54708/public_html/crm-deal-update-new-api.php on line 17 (0)
+/home/c/cz54708/public_html/bitrix/modules/crm/lib/Service/Factory.php:584
+#0: Bitrix\Crm\Service\Factory->getItem(NULL)
+	/home/c/cz54708/public_html/crm-deal-update-new-api.php:17
+----------
+
+otus - 2026-03-25 23:19:36 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to a member function launch() on null (0)
+/home/c/cz54708/public_html/crm-deal-update-new-api.php:21
+----------
+
+otus - 2026-03-25 23:51:06 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+The presetId must be defined for the Requisite or BankDetail entity types (0)
+/home/c/cz54708/public_html/bitrix/modules/crm/lib/attribute/fieldattributemanager.php:885
+#0: Bitrix\Crm\Attribute\FieldAttributeManager::getRequiredFields(integer, integer, array, integer, array)
+	/home/c/cz54708/public_html/bitrix/modules/crm/lib/entityrequisite.php:507
+#1: Bitrix\Crm\EntityRequisite->checkRequiredFieldsBeforeSave(integer, array, array)
+	/home/c/cz54708/public_html/bitrix/modules/crm/lib/entityrequisite.php:819
+#2: Bitrix\Crm\EntityRequisite->add(array)
+	/home/c/cz54708/public_html/create-company-with-reqs.php:37
+----------
+
+otus - 2026-03-28 13:14:47 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix\Main\Loader::includeModele() (0)
+/home/c/cz54708/public_html/hlblock-read-example.php:14
+----------
+
+otus - 2026-03-28 13:15:12 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix\Main\ORM\Entity::getClassName() (0)
+/home/c/cz54708/public_html/hlblock-read-example.php:25
+----------
+
+otus - 2026-03-28 13:16:24 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix\Main\ORM\Entity::getClassName() (0)
+/home/c/cz54708/public_html/hlblock-read-example.php:25
+----------
+
+otus - 2026-03-28 13:26:28 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Non-static method Bitrix\Main\ORM\Entity::getDataClass() cannot be called statically (0)
+/home/c/cz54708/public_html/hlblock-read-example.php:24
+----------
+
+otus - 2026-03-31 06:42:10 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Non-static method Bitrix\Main\ORM\Entity::getDataClass() cannot be called statically (0)
+/home/c/cz54708/public_html/hlblock-read-example.php:24
+----------
+
+otus - 2026-03-31 06:47:44 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Invalid highloadblock description ' NULL()
+'. (0)
+/home/c/cz54708/public_html/bitrix/modules/highloadblock/lib/highloadblocktable.php:400
+#0: Bitrix\Highloadblock\HighloadBlockTable::compileEntity(NULL)
+	/home/c/cz54708/public_html/hlblock-read-example.php:25
+----------
+
+otus - 2026-03-31 12:07:21 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Cannot access protected property Bitrix\Main\ORM\Data\AddResult::$isSuccess (0)
+/home/c/cz54708/public_html/hlblock-сreate-example.php:32
+----------
+
+otus - 2026-03-31 12:07:58 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Cannot access protected property Bitrix\Main\ORM\Data\AddResult::$isSuccess (0)
+/home/c/cz54708/public_html/hlblock-сreate-example.php:32
+----------
+
+otus - 2026-03-31 12:18:46 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix\Main\ORM\Data\DeleteResult::getId() (0)
+/home/c/cz54708/public_html/hlblock-delete-example.php:28
+----------
+
+otus - 2026-03-31 12:19:17 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Call to undefined method Bitrix\Main\ORM\Data\DeleteResult::getId() (0)
+/home/c/cz54708/public_html/hlblock-delete-example.php:28
+----------
+
+otus - 2026-03-31 12:37:58 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:5
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#7: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2026-03-31 12:38:37 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/epilog_before.php:93
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/epilog.php:2
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/footer.php:4
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:27
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:5
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:10
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#8: require(string)
+	/home/c/cz54708/public_html/404.php:7
+#9: include_once(string)
+	/home/c/cz54708/public_html/bitrix/urlrewrite.php:4
+----------
+
+otus - 2026-03-31 12:38:57 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:5
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:39:34 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:5
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:39:36 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:5
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:40:05 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:8
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:40:07 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:8
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:40:12 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:7
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:40:14 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:7
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:41:04 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:6
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:41:05 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:6
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:41:26 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Undefined constant "SITE_TEMPLATE_PATH" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_after.php:88
+#0: require
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog.php:11
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/header.php:1
+#2: require_once(string)
+	/home/c/cz54708/public_html/otus/debug.php:2
+#3: require_once(string)
+	/home/c/cz54708/public_html/local/php_interface/init.php:5
+#4: include_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#6: require_once(string)
+	/home/c/cz54708/public_html/index.php:8
+----------
+
+otus - 2026-03-31 12:50:27 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Failed opening required '/home/c/cz54708/public_html/local/php_interface/events.php' (include_path='.:/opt/php82/share/pear') (0)
+/home/c/cz54708/public_html/local/php_interface/init.php:4
+#0: include_once
+	/home/c/cz54708/public_html/bitrix/modules/main/include.php:1
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/include/prolog_before.php:19
+#2: require_once(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/public/session.php:8
+#3: require(string)
+	/home/c/cz54708/public_html/bitrix/tools/public_session.php:1
+----------
+
+otus - 2026-03-31 12:51:31 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\ArgumentException] 
+PantoneColors Entity has no `UF_COLOR_HEX_COE` field. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:573
+#0: Bitrix\Main\ORM\Entity->getField(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/objectify/entityobject.php:1008
+#1: Bitrix\Main\ORM\Objectify\EntityObject->__call(string, array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/objectify/entityobject.php:754
+#2: Bitrix\Main\ORM\Objectify\EntityObject->set(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/event.php:126
+#3: Bitrix\Main\ORM\Event->mergeObjectFields(object)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:1738
+#4: Bitrix\Main\ORM\Data\DataManager::callOnBeforeAddEvent(object, array, object)
+	/home/c/cz54708/public_html/bitrix/modules/highloadblock/lib/datamanager.php:60
+#5: Bitrix\Highloadblock\DataManager::add(array)
+	/home/c/cz54708/public_html/hlblock-сreate-example.php:25
+----------
+
+otus - 2026-04-22 22:33:54 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-22 22:37:08 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-22 22:41:31 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-27 22:53:16 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-27 23:01:08 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected identifier "Запрос", expecting ")" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:41
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-27 23:02:01 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected identifier "Запрос", expecting ")" (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:41
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-27 23:05:22 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Failed opening required '/bitrix/modules/main/include/prolog_before.php' (include_path='.:/opt/php82/share/pear') (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:16
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-27 23:10:23 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Base" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-27 23:12:54 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [ParseError] 
+syntax error, unexpected token "<", expecting end of file (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: require_once
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-28 07:17:39 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "\Otus\Orm\CourseTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:123
+#0: Bitrix\Main\ORM\Entity::getInstanceDirect(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:108
+#1: Bitrix\Main\ORM\Entity::getInstance(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:6
+#2: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-28 07:17:58 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "\Otus\Orm\CourseTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:123
+#0: Bitrix\Main\ORM\Entity::getInstanceDirect(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:108
+#1: Bitrix\Main\ORM\Entity::getInstance(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:6
+#2: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#3: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-28 07:19:15 - Host: cz54708.tw1.ru - FATAL - [ErrorException] E_COMPILE_ERROR
+Cannot declare class Otus\Orm\BookTable, because the name is already in use (0)
+/home/c/cz54708/public_html/local/php_interface/app/Otus/Orm/CourseTable.php:13
+----------
+
+otus - 2026-04-28 07:20:30 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Otus\Orm\DateField" not found (0)
+/home/c/cz54708/public_html/local/php_interface/app/Otus/Orm/CourseTable.php:52
+#0: Otus\Orm\CourseTable::getMap()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:232
+#1: Bitrix\Main\ORM\Entity->initialize(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:129
+#2: Bitrix\Main\ORM\Entity::getInstanceDirect(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/entity.php:108
+#3: Bitrix\Main\ORM\Entity::getInstance(string)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:8
+#4: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#5: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-28 07:34:54 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `NAME` (NAME) for \Otus\Orm\Course Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:3
+#6: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-04-28 07:46:58 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\ArgumentException] 
+Empty primary found when trying to query Teacher row. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:638
+#0: Bitrix\Main\ORM\Data\DataManager::validatePrimary(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:333
+#1: Bitrix\Main\ORM\Data\DataManager::getByPrimary(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:366
+#2: Bitrix\Main\ORM\Data\DataManager::getById(NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:3
+#3: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#4: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-03 22:24:46 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `Otus\Orm\CourseTeachersTable::COURSE` (Otus\Orm\CourseTeachersTable::COURSE.TEACHER.*) for \Otus\Orm\Course Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1153
+#1: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#2: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#3: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#4: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:9
+#5: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#6: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-03 22:43:32 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Iblock\Elements\ElementDoctorsTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-03 22:43:50 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `Otus\Orm\CourseTeachersTable::COURSE` (Otus\Orm\CourseTeachersTable::COURSE.TEACHER.*) for \Otus\Orm\Course Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1153
+#1: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#2: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#3: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#4: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:9
+#5: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#6: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-03 22:50:13 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `ID` (ID) for \Otus\Orm\CourseTeachers Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:9
+#6: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-03 22:53:55 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `TITLE` (TITLE) for \Otus\Orm\CourseTeachers Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:9
+#6: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-03 22:54:32 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `Otus\Orm\CourseTeachersTable::COURSE` (Otus\Orm\CourseTeachersTable::COURSE.*) for \Otus\Orm\CourseTeachers Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1153
+#1: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#2: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#3: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#4: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:9
+#5: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#6: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-03 22:58:38 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `TEACHER_FIRST_NAME` (TEACHER_FIRST_NAME) for \Otus\Orm\Course Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, NULL)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/data/datamanager.php:503
+#5: Bitrix\Main\ORM\Data\DataManager::getList(array)
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:9
+#6: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#7: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-04 15:01:15 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "Bitrix\Iblock\Elements\ElementDoctorsTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-05 13:23:41 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Error] 
+Class "TeacherTable" not found (0)
+/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php(135) : eval()'d code:1
+#0: eval
+	/home/c/cz54708/public_html/bitrix/modules/main/admin/php_command_line.php:135
+#1: require_once(string)
+	/home/c/cz54708/public_html/bitrix/admin/php_command_line.php:2
+----------
+
+otus - 2026-05-05 21:49:23 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `PROPERTY_81` (SPECIALIZATION_PROP.PROPERTY_81) for  Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1231
+#2: Bitrix\Main\ORM\Query\Query->addToSelectChain(string, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2476
+#3: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#4: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1017
+#5: Bitrix\Main\ORM\Query\Query->fetchAll()
+	/home/c/cz54708/public_html/orm-course-teacher-my.php:95
+----------
+
+otus - 2026-05-05 21:55:15 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown reference value `81` (0)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2983
+#0: Bitrix\Main\ORM\Query\Query->prepareJoinReference(array, string, string, string, string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2135
+#1: Bitrix\Main\ORM\Query\Query->buildJoinMap()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2498
+#2: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#3: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1017
+#4: Bitrix\Main\ORM\Query\Query->fetchAll()
+	/home/c/cz54708/public_html/orm-course-teacher-my.php:94
+----------
+
+otus - 2026-05-06 12:23:53 - Host: cz54708.tw1.ru - UNCAUGHT_EXCEPTION - [Bitrix\Main\SystemException] 
+Unknown field definition `IBLOCK_ID` (SPECIALIZATION_PROP.IBLOCK_ID) for \Bitrix\Iblock\ElementProperty Entity. (100)
+/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/chain.php:346
+#0: Bitrix\Main\ORM\Query\Chain::getChainByDefinition(object, string)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:3509
+#1: Bitrix\Main\ORM\Query\Query->getRegisteredChain(string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2844
+#2: Bitrix\Main\ORM\Query\Query->prepareJoinReference(array, string, string, string, string, boolean)
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2135
+#3: Bitrix\Main\ORM\Query\Query->buildJoinMap()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:2498
+#4: Bitrix\Main\ORM\Query\Query->buildQuery()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:942
+#5: Bitrix\Main\ORM\Query\Query->exec()
+	/home/c/cz54708/public_html/bitrix/modules/main/lib/orm/query/query.php:1017
+#6: Bitrix\Main\ORM\Query\Query->fetchAll()
+	/home/c/cz54708/public_html/orm-course-teacher-my.php:95
+----------
+

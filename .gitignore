@@ -1,3 +1,7 @@
 /bitrix/
 /upload/
 /vendor/
+# logs
+*.log
+__bx_log.log
+local/php_interface/logs/*.log
